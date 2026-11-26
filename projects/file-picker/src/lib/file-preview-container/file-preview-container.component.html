@@ -1,6 +1,8 @@
-<preview-lightbox *ngIf="lightboxFile" [file]="lightboxFile" (previewClose)="closeLightbox()"></preview-lightbox>
-<file-preview-item
-    *ngFor="let file of previewFiles"
+@if (lightboxFile) {
+  <preview-lightbox [file]="lightboxFile" (previewClose)="closeLightbox()"></preview-lightbox>
+}
+@for (file of previewFiles; track file) {
+  <file-preview-item
     [fileItem]="file"
     (removeFile)="removeFile.next($event)"
     (uploadSuccess)="uploadSuccess.next($event)"
@@ -10,4 +12,5 @@
     [adapter]="adapter"
     [captions]="captions"
     [enableAutoUpload]="enableAutoUpload"
-></file-preview-item>
+  ></file-preview-item>
+}

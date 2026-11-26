@@ -6,7 +6,7 @@ import {
 } from 'ngx-awesome-uploader';
 import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 import {DemoFilePickerAdapter} from './demo-file-picker.adapter';
-import {Component, OnInit, ViewChild} from '@angular/core';
+import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {Observable, of} from 'rxjs';
 import {delay } from 'rxjs/operators';
 
@@ -14,6 +14,7 @@ import {delay } from 'rxjs/operators';
     selector: 'app-demo-file-picker',
     templateUrl: './demo-file-picker.component.html',
     styleUrls: ['./demo-file-picker.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class DemoFilePickerComponent implements OnInit {

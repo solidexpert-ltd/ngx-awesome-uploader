@@ -1,11 +1,14 @@
 
 # NGX-AWESOME-UPLOADER
 
+Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd).
+This package continues [vugar005/ngx-awesome-uploader](https://github.com/vugar005/ngx-awesome-uploader). The MIT license and copyright stay with the original author.
+
 ![alt-text](https://raw.githubusercontent.com/vugar005/ngx-awesome-uploader/master/angular-image.gif?raw=true)
 
 
 
-[![npm](https://img.shields.io/npm/l/ngx-awesome-uploader.svg)]() [![NPM Downloads](https://img.shields.io/npm/dt/ngx-awesome-uploader.svg)](https://www.npmjs.com/package/ngx-awesome-uploader) [![npm demo](https://img.shields.io/badge/demo-online-ed1c46.svg)](https://stackblitz.com/edit/ngx-awesome-uploader?file=src%2Fapp%2Fsimple-demo%2Fsimple-demo.component.ts) [![npm](https://img.shields.io/twitter/follow/vugar005.svg?label=Follow)](https://twitter.com/vugar005) [![npm](https://img.shields.io/github/issues/vugar005/ngx-awesome-uploader.svg)](https://github.com/vugar005/ngx-awesome-uploader) [![npm](https://img.shields.io/github/last-commit/vugar005/ngx-awesome-uploader.svg)](https://github.com/vugar005/ngx-awesome-uploader) ![npm](https://img.shields.io/readthedocs/ngx-awesome-uploader.svg)
+[![npm](https://img.shields.io/npm/l/@solidexpert/ngx-awesome-uploader.svg)]() [![NPM Downloads](https://img.shields.io/npm/dt/@solidexpert/ngx-awesome-uploader.svg)](https://www.npmjs.com/package/@solidexpert/ngx-awesome-uploader) [![npm demo](https://img.shields.io/badge/demo-online-ed1c46.svg)](https://stackblitz.com/edit/ngx-awesome-uploader?file=src%2Fapp%2Fsimple-demo%2Fsimple-demo.component.ts) [![npm](https://img.shields.io/twitter/follow/vugar005.svg?label=Follow)](https://twitter.com/vugar005) [![npm](https://img.shields.io/github/issues/solidexpert-ltd/ngx-awesome-uploader.svg)](https://github.com/solidexpert-ltd/ngx-awesome-uploader) [![npm](https://img.shields.io/github/last-commit/solidexpert-ltd/ngx-awesome-uploader.svg)](https://github.com/solidexpert-ltd/ngx-awesome-uploader) ![npm](https://img.shields.io/readthedocs/ngx-awesome-uploader.svg)
 
 
 
@@ -16,7 +19,7 @@ This is an Angular Library for uploading files. It supports: File Upload and Pre
 
 
 Tested on Angular 6+. Supports Server Side Rendering.
->**Breaking Changes:** [Check Changes](https://github.com/vugar005/ngx-awesome-uploader/blob/master/breaking-changes-v10.md) changes if you come from version < 10.
+>**Breaking Changes:** [Check Changes](https://github.com/solidexpert-ltd/ngx-awesome-uploader/blob/master/breaking-changes-v10.md) changes if you come from version < 10.
 
 
 * [Install](#install)
@@ -43,7 +46,7 @@ Tested on Angular 6+. Supports Server Side Rendering.
 
 
 
-npm install ngx-awesome-uploader --save
+npm install @solidexpert/ngx-awesome-uploader --save
 
 
 
@@ -52,7 +55,7 @@ npm install ngx-awesome-uploader --save
 
 
 ```typescript
-import { FilePickerModule } from  'ngx-awesome-uploader';
+import { FilePickerModule } from  '@solidexpert/ngx-awesome-uploader';
 
 @NgModule({
   imports: [
@@ -70,7 +73,7 @@ custom adapter </b> which implements upload and remove requests. That's because 
 So this libray exposes a FilePickerAdapter abstract class which you can import on your new class file definition:
 
 
-``` import { FilePickerAdapter } from 'ngx-awesome-uploader';```
+``` import { FilePickerAdapter } from '@solidexpert/ngx-awesome-uploader';```
 
 
 
@@ -86,7 +89,7 @@ public abstract removeFile(fileItem: FilePreviewModel): Observable<any>;
 
 
 
-You can check DEMO adapter [here](https://github.com/vugar005/ngx-awesome-uploader/tree/master/projects/file-picker/src/lib/mock-file-picker.adapter.ts)
+You can check DEMO adapter [here](https://github.com/solidexpert-ltd/ngx-awesome-uploader/tree/master/projects/file-picker/src/lib/mock-file-picker.adapter.ts)
 
 
 
@@ -233,7 +236,7 @@ Emitted for every file */
 
 All validations are emitted through <b> ValidationError </b>event.
 
-To listen to validation errors (in case you provided validations), validationError event is emitted. validationError event implements interface [ValidationError](https://github.com/vugar005/ngx-awesome-uploader/blob/master/projects/file-picker/src/lib/validation-error.model.ts)
+To listen to validation errors (in case you provided validations), validationError event is emitted. validationError event implements interface [ValidationError](https://github.com/solidexpert-ltd/ngx-awesome-uploader/blob/master/projects/file-picker/src/lib/validation-error.model.ts)
 and which emits failed file and error type.
 
 Supported validations:
@@ -363,11 +366,11 @@ II) To use custom file preview template, pass your custom template as below:
 
 ```
 
-In custom template <b>uploadProgress</b> and <b>fileItem</b> (which implements [FilePrevieModel](https://github.com/vugar005/ngx-awesome-uploader/blob/master/projects/file-picker/src/lib/file-preview.model.ts) interface) are exposed .
+In custom template <b>uploadProgress</b> and <b>fileItem</b> (which implements [FilePrevieModel](https://github.com/solidexpert-ltd/ngx-awesome-uploader/blob/master/projects/file-picker/src/lib/file-preview.model.ts) interface) are exposed .
 
 ## Multi Language
 
-You can add multi language support for library by providing ***captions*** object (which implements [UploaderCaptions](https://github.com/vugar005/ngx-awesome-uploader/blob/master/projects/file-picker/src/lib/uploader-captions.ts) interface).
+You can add multi language support for library by providing ***captions*** object (which implements [UploaderCaptions](https://github.com/solidexpert-ltd/ngx-awesome-uploader/blob/master/projects/file-picker/src/lib/uploader-captions.ts) interface).
 
 
 

@@ -5,7 +5,8 @@ import {
   EventEmitter,
   NgZone,
   OnDestroy,
-  Renderer2
+  Renderer2,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { timer, Subscription } from 'rxjs';
 
@@ -22,6 +23,7 @@ import { UploaderCaptions } from '../uploader-captions';
     selector: 'file-drop',
     templateUrl: './file-drop.component.html',
     styleUrls: ['./file-drop.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class FileComponent implements OnDestroy {
