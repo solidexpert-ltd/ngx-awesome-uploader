@@ -42,5 +42,14 @@
     "karma-jasmine-html-reporter": "~1.7.0",
     "ng-packagr": "22.3.0",
     "typescript": "~6.0.3"
+  },
+  "description": "Angular 22 file upload component with drag & drop, real-time progress bar, preview, cropping, and multi-language support.",
+  "homepage": "https://docs.solid.expert/library/ngx-awesome-uploader",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/solidexpert-ltd/ngx-awesome-uploader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/solidexpert-ltd/ngx-awesome-uploader/issues"
   }
 }
